@@ -6,6 +6,6 @@ The purpose of this wiki is to be a repository of articles on Data & AI platform
 
 - [Terms](Terms)
 - [Guides](Guides)
-- [Open Source Tech](OpenSource)
-- [Vendor Platforms](VendorPlatforms)
+- [Open Source](Open-Source)
+- [Vendor Platforms](Vendor-Platforms)
 - [Individuals](Individuals)
