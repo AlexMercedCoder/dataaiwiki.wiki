@@ -4,7 +4,7 @@ Fivetran is a commercial cloud-based data integration platform that automates th
 
 ## Key Characteristics
 
-Fivetran follows an [[ELT (Extract, Transform, Load)]] methodology rather than traditional ETL, loading raw source data directly into the target platform and leaving transformations to downstream tools like [[DBT (Data Build Tool)]].
+Fivetran follows an [[ELT (Extract, Load, Transform)]] methodology rather than traditional ETL, loading raw source data directly into the target platform and leaving transformations to downstream tools like [[DBT (Data Build Tool)]].
 
 - **Fully Managed Connectors**: Offers zero-configuration pipelines that automatically adapt to schema changes (schema drift) in source APIs or databases.
 - **Incremental Loading**: Uses log-based [[CDC (Change Data Capture)]] to capture and replicate only updated or new records, reducing source system overhead and network transfer times.

@@ -9,7 +9,6 @@ The purpose of this wiki is to serve as an authoritative, community-driven resou
 - **[Individuals](Individuals)**: Learn about prominent contributors, advocates, and authors shaping the data engineering and AI space.
 - **[Vendor Platforms](Vendor-Platforms)**: In-depth overviews of commercial cloud data platforms, engines, and semantic integration systems.
 - **[Open Source Tools](Open-Source)**: Technical breakdowns of open data table formats, data catalog systems, orchestration engines, and vector databases.
-- **[Guides & Tutorials](Guides)**: Step-by-step walk-throughs covering lakehouse optimization, query federation, and catalog setups.
 - **[Core Terms & Concepts](Terms)**: Definitions and reference architectures for standard concepts in modern data stack and AI pipelines.
 
 ## How to Contribute
